@@ -1,26 +1,54 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
+	--font-sans: var(--font-geist-sans);
+	--font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+	--background: #f7f7f7;
+	--foreground: #131313;
+
+	--color-hero-card: #d0e9fb;
+	--color-accent-blue: #50a8e4;
+	--color-dark: #262424;
+	--color-white: #ffffff;
+	--color-muted: #505050;
+
+	--space-2xs: 8px;
+	--space-xs: 12px;
+	--space-sm: 16px;
+	--space-md: 24px;
+	--space-lg: 32px;
+	--space-xl: 48px;
+	--space-2xl: 64px;
+	--radius-sm: 8px;
+	--radius-md: 12px;
+	--radius-lg: 16px;
+	--touch-target: 44px;
+	--font-body-min: 16px;
+	--font-heading-mobile: 32px;
+	--font-card-mobile: 24px;
+	--font-card-tablet: 22px;
+	--font-card-compact: 20px;
+	--size-phone-tablet-w: 156px;
+	--size-phone-tablet-h: 335px;
+	--size-phone-mobile-w: 140px;
+	--size-phone-mobile-h: 300px;
+	--size-feature-min: 260px;
+	--size-avatar-mobile: 56px;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+	background: var(--background);
+	color: var(--foreground);
+	-webkit-font-smoothing: antialiased;
 }

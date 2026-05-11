@@ -1,0 +1,104 @@
+.trustedBy {
+	background: #f7f7f7;
+}
+
+.inner {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.625em;
+	padding: 1.5em 3.25em;
+	overflow: hidden;
+}
+
+.label {
+	width: 9.5em;
+	font-family: Inter, sans-serif;
+	font-size: 1em;
+	font-weight: 500;
+	color: #131313;
+	letter-spacing: -0.48px;
+	line-height: 1.5;
+	flex-shrink: 0;
+}
+
+.logoViewport {
+	flex: 0 0 73.5em;
+	max-width: 73.5em;
+	overflow: hidden;
+}
+
+.logos {
+	display: flex;
+	align-items: center;
+	width: max-content;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	will-change: transform;
+}
+
+.logoItem {
+	flex-shrink: 0;
+	width: 15em;
+	height: 4.5em;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.logoItem img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
+/* ─── Tablet ≤991px ──────────────────────────────────────────────────── */
+@media (max-width: 991px) {
+	.inner {
+		flex-direction: column;
+		gap: 1.5em;
+		padding: 1.5em;
+	}
+
+	.label {
+		text-align: center;
+	}
+
+	.logoViewport {
+		flex: 0 1 100%;
+		max-width: 100%;
+	}
+
+	.logoItem {
+		width: 10em;
+		height: 3em;
+	}
+}
+
+/* ─── Mobile ≤767px ──────────────────────────────────────────────────── */
+@media (max-width: 767px) {
+	.inner {
+		padding: 1.5em 1em;
+	}
+
+	.logoItem {
+		width: 8em;
+		height: 2.75em;
+	}
+}
+
+/* ─── Mobile portrait ≤479px ─────────────────────────────────────────── */
+@media (max-width: 479px) {
+	.logoItem {
+		width: 6.5em;
+		height: 2.25em;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.logos {
+		transform: none !important;
+	}
+}

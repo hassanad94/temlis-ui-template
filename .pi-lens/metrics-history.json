@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "files": {
+    "src/components/Hero.tsx": {
+      "latest": {
+        "commit": "11d1e50",
+        "timestamp": "2026-05-11T16:12:08.916Z",
+        "mi": 35.7,
+        "cognitive": 0,
+        "nesting": 2,
+        "lines": 80,
+        "maxCyclomatic": 1,
+        "entropy": 5.7
+      },
+      "history": [
+        {
+          "commit": "11d1e50",
+          "timestamp": "2026-05-11T16:12:08.916Z",
+          "mi": 35.7,
+          "cognitive": 0,
+          "nesting": 2,
+          "lines": 80,
+          "maxCyclomatic": 1,
+          "entropy": 5.7
+        }
+      ],
+      "trend": "stable"
+    },
+    "src/components/FeatureShowcase.tsx": {
+      "latest": {
+        "commit": "11d1e50",
+        "timestamp": "2026-05-11T16:14:15.638Z",
+        "mi": 39.4,
+        "cognitive": 11,
+        "nesting": 3,
+        "lines": 60,
+        "maxCyclomatic": 11,
+        "entropy": 5.43
+      },
+      "history": [
+        {
+          "commit": "11d1e50",
+          "timestamp": "2026-05-11T16:14:15.638Z",
+          "mi": 39.4,
+          "cognitive": 11,
+          "nesting": 3,
+          "lines": 60,
+          "maxCyclomatic": 11,
+          "entropy": 5.43
+        }
+      ],
+      "trend": "stable"
+    },
+    "src/components/ImpactFeatures.tsx": {
+      "latest": {
+        "commit": "11d1e50",
+        "timestamp": "2026-05-11T16:22:08.466Z",
+        "mi": 32.9,
+        "cognitive": 16,
+        "nesting": 2,
+        "lines": 113,
+        "maxCyclomatic": 11,
+        "entropy": 5.75
+      },
+      "history": [
+        {
+          "commit": "11d1e50",
+          "timestamp": "2026-05-11T16:22:08.466Z",
+          "mi": 32.9,
+          "cognitive": 16,
+          "nesting": 2,
+          "lines": 113,
+          "maxCyclomatic": 11,
+          "entropy": 5.75
+        }
+      ],
+      "trend": "stable"
+    },
+    "src/components/HowItWorks.tsx": {
+      "latest": {
+        "commit": "11d1e50",
+        "timestamp": "2026-05-11T16:46:26.262Z",
+        "mi": 38.3,
+        "cognitive": 6,
+        "nesting": 2,
+        "lines": 75,
+        "maxCyclomatic": 2,
+        "entropy": 5.48
+      },
+      "history": [
+        {
+          "commit": "11d1e50",
+          "timestamp": "2026-05-11T16:28:37.706Z",
+          "mi": 40.2,
+          "cognitive": 6,
+          "nesting": 2,
+          "lines": 64,
+          "maxCyclomatic": 2,
+          "entropy": 5.47
+        },
+        {
+          "commit": "11d1e50",
+          "timestamp": "2026-05-11T16:46:26.262Z",
+          "mi": 38.3,
+          "cognitive": 6,
+          "nesting": 2,
+          "lines": 75,
+          "maxCyclomatic": 2,
+          "entropy": 5.48
+        }
+      ],
+      "trend": "stable"
+    },
+    "src/components/BlogArticles.tsx": {
+      "latest": {
+        "commit": "11d1e50",
+        "timestamp": "2026-05-11T16:29:08.684Z",
+        "mi": 37.6,
+        "cognitive": 4,
+        "nesting": 2,
+        "lines": 82,
+        "maxCyclomatic": 4,
+        "entropy": 5.35
+      },
+      "history": [
+        {
+          "commit": "11d1e50",
+          "timestamp": "2026-05-11T16:29:08.684Z",
+          "mi": 37.6,
+          "cognitive": 4,
+          "nesting": 2,
+          "lines": 82,
+          "maxCyclomatic": 4,
+          "entropy": 5.35
+        }
+      ],
+      "trend": "stable"
+    },
+    "src/components/Footer.tsx": {
+      "latest": {
+        "commit": "11d1e50",
+        "timestamp": "2026-05-11T16:29:26.123Z",
+        "mi": 37.5,
+        "cognitive": 2,
+        "nesting": 1,
+        "lines": 80,
+        "maxCyclomatic": 1,
+        "entropy": 5.54
+      },
+      "history": [
+        {
+          "commit": "11d1e50",
+          "timestamp": "2026-05-11T16:29:26.123Z",
+          "mi": 37.5,
+          "cognitive": 2,
+          "nesting": 1,
+          "lines": 80,
+          "maxCyclomatic": 1,
+          "entropy": 5.54
+        }
+      ],
+      "trend": "stable"
+    },
+    "src/app/page.tsx": {
+      "latest": {
+        "commit": "11d1e50",
+        "timestamp": "2026-05-11T16:46:26.575Z",
+        "mi": 57.6,
+        "cognitive": 0,
+        "nesting": 1,
+        "lines": 20,
+        "maxCyclomatic": 1,
+        "entropy": 3.61
+      },
+      "history": [
+        {
+          "commit": "11d1e50",
+          "timestamp": "2026-05-11T16:46:26.575Z",
+          "mi": 57.6,
+          "cognitive": 0,
+          "nesting": 1,
+          "lines": 20,
+          "maxCyclomatic": 1,
+          "entropy": 3.61
+        }
+      ],
+      "trend": "stable"
+    }
+  },
+  "capturedAt": "2026-05-11T16:46:31.576Z"
+}

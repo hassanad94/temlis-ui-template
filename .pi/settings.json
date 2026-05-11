@@ -1,0 +1,14 @@
+{
+	"subagents": {
+		"agentOverrides": {
+			"gsap-core": { "disabled": true },
+			"gsap-frameworks": { "disabled": true },
+			"gsap-performance": { "disabled": true },
+			"gsap-plugins": { "disabled": true },
+			"gsap-react": { "disabled": true },
+			"gsap-scrolltrigger": { "disabled": true },
+			"gsap-timeline": { "disabled": true },
+			"gsap-utils": { "disabled": true }
+		}
+	}
+}

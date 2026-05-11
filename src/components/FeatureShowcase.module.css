@@ -1,0 +1,380 @@
+.section {
+	background: #f7f7f7;
+	padding: 80px 52px;
+	overflow: hidden;
+}
+
+.container {
+	max-width: 1176px;
+	margin-inline: auto;
+	display: flex;
+	flex-direction: column;
+	gap: 64px;
+}
+
+.header {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 16px;
+	text-align: center;
+}
+
+.badge {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	height: 28px;
+	padding: 0 16px;
+	border-radius: 28px;
+	background: #fff;
+	font-size: 12px;
+	letter-spacing: 1.44px;
+	line-height: 1.333;
+	color: #131313;
+}
+
+.header h2 {
+	max-width: 576px;
+	font-size: 64px;
+	font-weight: 500;
+	line-height: 1.125;
+	letter-spacing: -2.56px;
+	color: #262424;
+}
+
+.header p {
+	max-width: 375px;
+	font-size: 16px;
+	line-height: 1.5;
+	color: #505050;
+}
+
+.carousel {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+.cardShell {
+	min-height: 448px;
+}
+
+.card {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(320px, 0.72fr);
+	gap: 24px;
+	min-height: 448px;
+	padding: 16px;
+	border-radius: 24px;
+	background: #fff;
+}
+
+.visual {
+	position: relative;
+	overflow: hidden;
+	min-height: 416px;
+	border-radius: 8px;
+	background: #f7f7f7;
+	display: grid;
+	place-items: center;
+}
+
+.copy {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 12px;
+	padding: 24px;
+}
+
+.icon {
+	width: 48px;
+	height: 48px;
+	border-radius: 12px;
+	background: #a0f4d8;
+	display: grid;
+	place-items: center;
+	font-size: 16px;
+	font-weight: 500;
+	color: #262424;
+}
+
+.copy h3 {
+	font-size: 32px;
+	font-weight: 500;
+	line-height: 1.25;
+	letter-spacing: -1.28px;
+	color: #262424;
+}
+
+.copy p {
+	font-size: 16px;
+	line-height: 1.5;
+	color: #505050;
+}
+
+.controls {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 18px;
+}
+
+.controls button {
+	border: none;
+	cursor: pointer;
+}
+
+.controls > button {
+	width: 44px;
+	height: 44px;
+	border-radius: 14px;
+	background: #262424;
+	color: #fff;
+	font-size: 18px;
+}
+
+.dots {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.dots button {
+	width: 10px;
+	height: 10px;
+	border-radius: 999px;
+	background: rgba(38, 36, 36, 0.2);
+	transition:
+		width 0.25s ease,
+		background-color 0.25s ease;
+}
+
+.dots .activeDot {
+	width: 32px;
+	background: #262424;
+}
+
+.stack,
+.progressBox {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	width: min(396px, 78%);
+}
+
+.stack span,
+.progressBox,
+.teamBox {
+	border-radius: 14px;
+	background: #fff;
+	box-shadow: 0 24px 64px rgba(0, 0, 0, 0.08);
+	padding: 18px;
+}
+
+.stack span {
+	display: block;
+	font-size: 16px;
+	color: #262424;
+}
+
+.stack span:nth-child(2) {
+	transform: translateX(32px);
+}
+
+.calendar {
+	display: grid;
+	grid-template-columns: repeat(4, 52px);
+	gap: 12px;
+	padding: 24px;
+	border-radius: 16px;
+	background: #fff;
+	box-shadow: 0 24px 64px rgba(0, 0, 0, 0.08);
+}
+
+.calendar span {
+	height: 52px;
+	border-radius: 12px;
+	background: #eef0f1;
+}
+
+.calendar .active {
+	background: #a0f4d8;
+}
+
+.progressBox b {
+	font-size: 56px;
+	line-height: 1;
+	color: #262424;
+}
+
+.progressBox span {
+	height: 12px;
+	border-radius: 99px;
+	background: #e5e5e5;
+}
+
+.progressBox span:nth-child(2) {
+	width: 92%;
+	background: #a0f4d8;
+}
+.progressBox span:nth-child(3) {
+	width: 68%;
+}
+.progressBox span:nth-child(4) {
+	width: 78%;
+}
+
+.teamBox {
+	display: flex;
+	align-items: center;
+	gap: 0;
+}
+
+.teamBox span,
+.teamBox b {
+	width: 72px;
+	height: 72px;
+	border-radius: 50%;
+	margin-left: -18px;
+	border: 3px solid #fff;
+	background: linear-gradient(135deg, #d0e9fb, #a0f4d8);
+}
+
+.teamBox span:first-child {
+	margin-left: 0;
+}
+.teamBox span:nth-child(2) {
+	background: linear-gradient(135deg, #ede87e, #f3c6a3);
+}
+.teamBox span:nth-child(3) {
+	background: linear-gradient(135deg, #c8b7ff, #50a8e4);
+}
+.teamBox b {
+	display: grid;
+	place-items: center;
+	background: #262424;
+	color: #fff;
+}
+
+@media (max-width: 991px) {
+	.section {
+		padding: 64px 24px;
+	}
+	.header h2 {
+		font-size: 48px;
+		letter-spacing: -1.92px;
+	}
+	.card,
+	.cardShell {
+		min-height: auto;
+	}
+	.container {
+		gap: var(--space-xl);
+	}
+	.card {
+		grid-template-columns: 1fr;
+		gap: var(--space-sm);
+	}
+	.copy {
+		padding: var(--space-md);
+	}
+	.visual {
+		min-height: 280px;
+	}
+	.stack,
+	.progressBox {
+		width: min(396px, 90%);
+	}
+	.controls > button {
+		min-width: var(--touch-target);
+		min-height: var(--touch-target);
+	}
+}
+
+@media (max-width: 767px) {
+	.section {
+		padding: 48px 16px;
+	}
+	.header h2 {
+		font-size: 40px;
+		letter-spacing: -1.6px;
+	}
+	.container,
+	.carousel {
+		gap: var(--space-lg);
+	}
+	.card {
+		padding: var(--space-xs);
+		border-radius: var(--space-lg);
+	}
+	.visual {
+		min-height: 240px;
+	}
+	.copy {
+		padding: var(--space-2xs);
+	}
+	.copy h3 {
+		font-size: 28px;
+	}
+	.copy p {
+		font-size: var(--font-body-min);
+	}
+	.controls {
+		justify-content: space-between;
+		gap: var(--space-xs);
+	}
+	.dots button {
+		min-width: var(--touch-target);
+		min-height: var(--touch-target);
+		background-clip: content-box;
+		padding: 17px;
+	}
+	.calendar {
+		grid-template-columns: repeat(4, minmax(0, 44px));
+		gap: var(--space-2xs);
+		padding: var(--space-sm);
+	}
+	.calendar span {
+		height: var(--touch-target);
+	}
+	.teamBox span,
+	.teamBox b {
+		width: 56px;
+		height: 56px;
+		margin-left: -12px;
+	}
+}
+
+@media (max-width: 479px) {
+	.section {
+		padding: var(--space-xl) var(--space-sm);
+	}
+	.header h2 {
+		font-size: var(--space-lg);
+		letter-spacing: -1.28px;
+	}
+	.visual {
+		min-height: 220px;
+	}
+	.copy h3 {
+		font-size: var(--space-md);
+		letter-spacing: -0.96px;
+	}
+	.controls {
+		flex-wrap: wrap;
+		justify-content: center;
+	}
+	.stack span,
+	.progressBox,
+	.teamBox {
+		padding: var(--space-xs);
+	}
+	.stack span:nth-child(2) {
+		transform: none;
+	}
+	.progressBox b {
+		font-size: var(--space-xl);
+	}
+}

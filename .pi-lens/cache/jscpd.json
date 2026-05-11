@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "clones": [
+    {
+      "fileA": "src/components/FeatureShowcase.module.css",
+      "startA": 24,
+      "fileB": "src/components/ImpactFeatures.module.css",
+      "startB": 29,
+      "lines": 30,
+      "tokens": 0
+    }
+  ],
+  "duplicatedLines": 29,
+  "totalLines": 3313,
+  "percentage": 0.88
+}

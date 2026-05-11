@@ -1,0 +1,4 @@
+{
+  "signature": "src/components/FeatureShowcase.tsx::Unresolved from this turn — src/components/FeatureShowcase.tsx:\n🔴 STOP — 1 issue(s) must be fixed:\n  L101: The ARIA attribute 'aria-label' is not supported by this element.",
+  "sessionId": "lens-mp1e62ra-819ae6eb"
+}

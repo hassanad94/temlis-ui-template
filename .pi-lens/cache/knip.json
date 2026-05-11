@@ -1,0 +1,118 @@
+{
+  "success": true,
+  "issues": [
+    {
+      "type": "file",
+      "name": "src/lib/utils.ts",
+      "file": "src/lib/utils.ts"
+    },
+    {
+      "type": "dependency",
+      "name": "@base-ui/react",
+      "file": "package.json",
+      "line": 11
+    },
+    {
+      "type": "dependency",
+      "name": "class-variance-authority",
+      "file": "package.json",
+      "line": 13
+    },
+    {
+      "type": "dependency",
+      "name": "clsx",
+      "file": "package.json",
+      "line": 14
+    },
+    {
+      "type": "dependency",
+      "name": "lucide-react",
+      "file": "package.json",
+      "line": 16
+    },
+    {
+      "type": "dependency",
+      "name": "shadcn",
+      "file": "package.json",
+      "line": 20
+    },
+    {
+      "type": "dependency",
+      "name": "tailwind-merge",
+      "file": "package.json",
+      "line": 21
+    },
+    {
+      "type": "dependency",
+      "name": "tw-animate-css",
+      "file": "package.json",
+      "line": 22
+    },
+    {
+      "type": "devDependency",
+      "name": "@biomejs/biome",
+      "file": "package.json",
+      "line": 25
+    }
+  ],
+  "unusedExports": [],
+  "unusedFiles": [
+    {
+      "type": "file",
+      "name": "src/lib/utils.ts",
+      "file": "src/lib/utils.ts"
+    }
+  ],
+  "unusedDeps": [
+    {
+      "type": "dependency",
+      "name": "@base-ui/react",
+      "file": "package.json",
+      "line": 11
+    },
+    {
+      "type": "dependency",
+      "name": "class-variance-authority",
+      "file": "package.json",
+      "line": 13
+    },
+    {
+      "type": "dependency",
+      "name": "clsx",
+      "file": "package.json",
+      "line": 14
+    },
+    {
+      "type": "dependency",
+      "name": "lucide-react",
+      "file": "package.json",
+      "line": 16
+    },
+    {
+      "type": "dependency",
+      "name": "shadcn",
+      "file": "package.json",
+      "line": 20
+    },
+    {
+      "type": "dependency",
+      "name": "tailwind-merge",
+      "file": "package.json",
+      "line": 21
+    },
+    {
+      "type": "dependency",
+      "name": "tw-animate-css",
+      "file": "package.json",
+      "line": 22
+    },
+    {
+      "type": "devDependency",
+      "name": "@biomejs/biome",
+      "file": "package.json",
+      "line": 25
+    }
+  ],
+  "unlistedDeps": [],
+  "summary": "Found 9 issues"
+}

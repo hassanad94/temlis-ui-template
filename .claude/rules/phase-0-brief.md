@@ -1,20 +1,21 @@
 ---
-description: Rules for Phase 0 — auto-generating the project brief from the first Figma page
+description: Rules for Phase 0 — auto-generating the project brief from the first page of a .pen file
 ---
 
-# Phase 0: Project Brief (Auto-Generated from Figma)
+# Phase 0: Project Brief (Auto-Generated from Pencil)
 
-The project brief is always extracted from the **first page** of the Figma file. Do NOT ask the user for brief details manually — parse them from the design.
+The project brief is always extracted from the **first page** of the .pen file. Do NOT ask the user for brief details manually — parse them from the design.
 
 ## Process
 
-1. Use `get_metadata` on the Figma URL to identify the first page and its frames
-2. Use `get_design_context` on the first page to extract all design information
-3. Use `get_screenshot` on the first page for visual reference
+1. Use `open_document` with the .pen file path, then `get_editor_state(include_schema: true)` to identify pages and frames
+2. Use `get_variables` to extract design tokens (colors, typography, spacing, shadows, border-radius)
+3. Use `batch_get` on the first page's top-level nodes (readDepth: 3) to extract all design information
+4. Use `get_screenshot` on the first page's root frame for visual reference
 
 ## What to Extract
 
-Parse the first Figma page and derive:
+Parse the first page of the .pen file and derive:
 
 1. **Project name** — from the file name or any title/heading text on the first page
 2. **Brand colors** — extract all unique colors used (backgrounds, text, accents, borders) as hex values. Categorize as primary, secondary, accent, neutrals

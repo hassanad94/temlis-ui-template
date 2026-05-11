@@ -16,18 +16,18 @@ description: Rules for Phase 2 — building the desktop version from Figma desig
 
 Build desktop-first but **include responsive styles in every component**. Do not defer responsive to a later phase — each component must work from desktop down to mobile (320px) when it's built.
 
-## Figma MCP Access (CRITICAL — do this FIRST)
+## Pencil MCP Access (CRITICAL — do this FIRST)
 
-Every component MUST be built from live Figma data, not from text descriptions or summaries in SITE_MAP.md.
+Every component MUST be built from live Pencil data, not from text descriptions or summaries in SITE_MAP.md.
 
 **Required workflow for each section:**
 
-1. **Read SITE_MAP.md** — get the `fileKey` and `nodeId` for the section you're building
-2. **Call `get_design_context`** with the fileKey and nodeId — extract exact text, colors, typography, spacing, layout structure, and image references
-3. **Call `get_screenshot`** with the fileKey and nodeId — use as visual reference for layout, alignment, column count, and positioning
+1. **Read SITE_MAP.md** — get the `filePath` and `nodeId` for the section you're building
+2. **Call `batch_get`** with the filePath and nodeId (readDepth: 3) — extract exact text, colors, typography, spacing, layout structure, and image references
+3. **Call `get_screenshot`** with the filePath and nodeId — use as visual reference for layout, alignment, column count, and positioning
 4. **Build the component** using ONLY the data from steps 2 and 3
 
-**EXACT TEXT**: Use character-for-character text from `get_design_context`. Never paraphrase, rewrite, shorten, or invent copy. If the design says "Transform your business" do NOT write "Transforming businesses" or any variation.
+**EXACT TEXT**: Use character-for-character text from `batch_get`. Never paraphrase, rewrite, shorten, or invent copy. If the design says "Transform your business" do NOT write "Transforming businesses" or any variation.
 
 **NO INVENTED FEATURES**: Do not add animations, scroll effects, parallax, hover transitions, gradient overlays, or any visual/interactive behavior unless it is explicitly present in the Figma design or specifically requested by the user. Simple, static HTML/CSS that matches the design is always correct.
 
@@ -39,7 +39,7 @@ Every component MUST be built from live Figma data, not from text descriptions o
 
 1. Update your global stylesheet (`global.css` from this starter, relocated as needed: `app/globals.css` for Next.js, `src/app.css` for SvelteKit, `src/styles/global.css` for Astro/Vite) with design tokens from the brief and Figma analysis
 2. Update your root layout file (e.g., `app/layout.tsx` for Next.js, `src/routes/+layout.svelte` for SvelteKit, `src/layouts/BaseLayout.astro` for Astro, `src/App.vue` for Vue) with project-specific meta, fonts, and title
-3. Set `--size-container-ideal` to the Figma frame width (e.g., 1440 for a 1440px design — no px unit)
+3. Set `--size-container-ideal` to the design frame width (e.g., 1440 for a 1440px design — no px unit)
 
 ## Units (CRITICAL) — Fluid Scaling with em
 
@@ -172,15 +172,15 @@ The fluid scaling system handles most sizing automatically — font-sizes, paddi
 - The global CSS reset already sets headings to use `var(--font-heading)` and a base line-height, but it does NOT set font-weight — the browser default bold must be explicitly overridden when Figma specifies Regular (400).
 - When building headings, always set `font-weight` explicitly to match Figma. Never rely on browser defaults.
 
-## Desktop Fidelity (Source of Truth: Figma MCP)
+## Desktop Fidelity (Source of Truth: Pencil MCP)
 
-All fidelity checks reference data from `get_design_context` and `get_screenshot` — not from memory, summaries, or SITE_MAP.md descriptions.
+All fidelity checks reference data from `batch_get` and `get_screenshot` — not from memory, summaries, or SITE_MAP.md descriptions.
 
-- **Spacing**: Match exact values from `get_design_context` (converted to em)
-- **Typography**: Match exact font-size (em), font-weight, line-height (unitless ratio), letter-spacing (px) from `get_design_context`. Never assume headings are bold — use the actual weight from Figma.
-- **Colors**: Match exact hex values from `get_design_context`, mapped to CSS custom properties
+- **Spacing**: Match exact values from `batch_get` (converted to em)
+- **Typography**: Match exact font-size (em), font-weight, line-height (unitless ratio), letter-spacing (px) from `batch_get`. Never assume headings are bold — use the actual weight from the design.
+- **Colors**: Match exact hex values from `batch_get` / `get_variables`, mapped to CSS custom properties
 - **Layout**: Column count, flex direction, alignment must match `get_screenshot`
-- **Border radius, shadows, visual treatments**: Match exact values from `get_design_context`
-- **Text content**: Character-for-character match from `get_design_context` — no lorem ipsum, no rewriting
-- **Images**: Use downloaded images from your static asset folder, presented exactly as shown in `get_screenshot`
-- **No additions**: Do NOT add animations, transitions, hover effects, or decorative elements that don't appear in the Figma design
+- **Border radius, shadows, visual treatments**: Match exact values from `batch_get`
+- **Text content**: Character-for-character match from `batch_get` — no lorem ipsum, no rewriting
+- **Images**: Use exported images from your static asset folder, presented exactly as shown in `get_screenshot`
+- **No additions**: Do NOT add animations, transitions, hover effects, or decorative elements that don't appear in the design
